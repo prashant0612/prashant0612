@@ -1,123 +1,190 @@
-<h1 align="center">Hi, I'm Prashant Verma 👋</h1>
+<!-- ===================== HEADER ===================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Prashant%20Verma&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20Micro-Frontends&descSize=18&descAlignY=60&animation=fadeIn" alt="header" />
 
-<p align="center">
-  <b>Frontend Developer</b> · React · Next.js · Micro-Frontends<br/>
-  📍 Bengaluru, India
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/prashant-verma0024/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:prashantverma0612@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+scalable+React+%26+Next.js+apps;Micro-frontends+with+Module+Federation;Serving+20M%2B+users+at+scale;Open+to+new+opportunities+%F0%9F%9A%80)](https://git.io/typing-svg)
 
----
+<br/>
 
-## 🚀 About Me
+<a href="https://www.linkedin.com/in/prashant-verma0024/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:prashantverma0612@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/prashant0612"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-Frontend Developer with **2.5 years of experience** building scalable React and Next.js applications, including **micro-frontend platforms** and **enterprise B2B products**. I enjoy working on authentication, RBAC, performance optimization, and CI/CD on AWS.
+<br/><br/>
 
-- 💼 Software Developer (Frontend) at **Corefares Consulting Pvt. Ltd**
-- 🏗️ Currently building micro-frontend apps with **Module Federation + Rsbuild**
-- 🎓 B.Tech CSE (CGPA 8.17)
-- 🤝 Open to collaborating on **React, Next.js, Node.js** and DSA
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/prashant-verma0024/) or at prashantverma0612@gmail.com
+![Profile Views](https://komarev.com/ghpvc/?username=prashant0612&label=Profile%20Views&color=0e75b6&style=flat-square)
+![Location](https://img.shields.io/badge/📍_Bengaluru-India-orange?style=flat-square)
+![Experience](https://img.shields.io/badge/Experience-2.5_Years-success?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Open_to_Work-brightgreen?style=flat-square)
+
+</div>
 
 ---
 
-## 🛠 Tech Stack
+## 👨‍💻 About Me
 
-**Frontend**
+```js
+const prashant = {
+  role: "Software Developer (Frontend)",
+  company: "Corefares Consulting Pvt. Ltd",
+  location: "Bengaluru, India 🇮🇳",
+  experience: "2.5 years",
+  currentFocus: ["Micro-Frontends", "Module Federation", "RBAC & Session Security"],
+  stack: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Node.js"],
+  cloud: ["Docker", "AWS (ECR, EKS)", "CI/CD"],
+  lookingFor: "Challenging frontend roles in product teams",
+  funFact: "I use AI tools like Copilot & Claude to ship faster 🤖",
+};
+```
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux%20Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/-TanStack%20Query-FF4154?style=flat&logo=reactquery&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Rsbuild](https://img.shields.io/badge/-Rsbuild-FFA500?style=flat&logo=rspack&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Chart.js](https://img.shields.io/badge/-Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white)
+I build **scalable React and Next.js applications**, from **micro-frontend platforms** to **enterprise B2B products**, with a strong focus on authentication, RBAC, performance optimization and CI/CD on AWS.
 
-**Backend & Databases**
+---
 
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
-![Fastify](https://img.shields.io/badge/-Fastify-000000?style=flat&logo=fastify&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+## 🛠️ Tech Stack
 
-**DevOps, Testing & Tools**
+<div align="center">
 
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS%20(ECR%2C%20EKS)-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/-Bitbucket%20Pipelines-0052CC?style=flat&logo=bitbucket&logoColor=white)
-![Jest](https://img.shields.io/badge/-Jest%20%2B%20RTL-C21325?style=flat&logo=jest&logoColor=white)
-![Sentry](https://img.shields.io/badge/-Sentry-362D59?style=flat&logo=sentry&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
-![ESLint](https://img.shields.io/badge/-ESLint-4B32C3?style=flat&logo=eslint&logoColor=white)
+### Frontend
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,vite,html,css&perline=9" />
 
-**Core Concepts:** Micro-Frontends · Module Federation · SSR · RBAC · JWT Auth & Session Management · Performance Optimization · Responsive Design
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastify,graphql,mongodb,mysql&perline=6" />
 
-**AI-Assisted Development:** GitHub Copilot · Claude · Prompt Engineering
+### DevOps & Tools
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,bitbucket,git,github,jest,sentry,eslint,vscode&perline=10" />
+
+</div>
+
+<details>
+<summary><b>📚 Full skill list</b></summary>
+
+<br/>
+
+| Category | Skills |
+|---|---|
+| **Frontend** | JavaScript, TypeScript, React.js, Next.js, Redux Toolkit, TanStack Query, Tailwind CSS, Rsbuild, Vite, Chart.js, HTML5, CSS3 |
+| **Architecture** | Micro-Frontends, Module Federation, SSR, Responsive Design, Performance Optimization |
+| **Auth & Security** | JWT Authentication, Session Management, RBAC, Axios Interceptors |
+| **Backend & APIs** | Node.js (Express, Fastify), REST APIs, GraphQL, MySQL, MongoDB |
+| **DevOps** | Docker, Kubernetes, AWS (ECR, EKS), Bitbucket Pipelines, CI/CD |
+| **Testing & Monitoring** | Jest, React Testing Library, E2E Testing, Sentry, Amplitude |
+| **Forms & Tooling** | Formik, Yup, React Hook Form, Axios, ESLint, Husky, Git |
+| **AI-Assisted Dev** | GitHub Copilot, Claude, Prompt Engineering |
+
+</details>
 
 ---
 
 ## 💼 Experience
 
-**Software Developer – Frontend · Corefares Consulting Pvt. Ltd** (Feb 2026 – Present)
-- Building micro-frontend modules for the **CoreFares** travel platform and **CoreDesk** helpdesk client using Module Federation, Rsbuild and Tailwind CSS
-- Implemented JWT session handling, Axios interceptors (401 refresh & retry) and RBAC across multiple apps
-- Set up Amplitude Session Replay (with PII masking) and Sentry for observability
-- Contributed to Docker + AWS (ECR, EKS) CI/CD pipelines via Bitbucket Pipelines
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Frontend Developer · Walsis eConnect India (P) Ltd** (May 2024 – Feb 2026)
-- Worked on the **Sarthaks.com** student dashboard frontend serving **20M+ users** (Next.js, Tailwind CSS)
-- Built test-taking and performance-tracking components with personalized progress visualization
-- Improved **Quizard**'s quiz creator: fixed SSR issues for SEO, added new question types and multiplayer quizzes
+### 🏢 Corefares Consulting Pvt. Ltd
+**Software Developer – Frontend**
+<sub>Feb 2026 – Present</sub>
+
+- 🧩 Micro-frontend modules for **CoreFares** (travel) & **CoreDesk** (helpdesk) with Module Federation + Rsbuild
+- 🔐 JWT session handling, Axios 401 refresh/retry & RBAC across apps
+- 📈 Amplitude Session Replay (PII masking) & Sentry observability
+- 🚢 Docker + AWS ECR/EKS CI/CD via Bitbucket Pipelines
+
+</td>
+<td width="50%" valign="top">
+
+### 🏢 Walsis eConnect India (P) Ltd
+**Frontend Developer**
+<sub>May 2024 – Feb 2026</sub>
+
+- 🎓 **Sarthaks.com** student dashboard serving **20M+ users** (Next.js, Tailwind)
+- 📊 Test-taking & performance-tracking components with progress visualization
+- 🎮 **Quizard**: fixed SSR for SEO, added new question types & multiplayer quizzes
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📦 Featured Projects
+## 🚀 Featured Projects
 
-### 🎫 CoreDesk – Enterprise Email Helpdesk Platform
-`React 19` `Vite` `Tailwind CSS 4` `Chart.js` `Formik`
-- Email reply/compose workspace with rich-text editor, canned responses, attachment validation and auto-saved drafts
-- RBAC via permission codes using a reusable guard component and a cached, fail-closed permission hook
-- Live Chart.js dashboard (15s refresh), agent break state machine, and TAT reports with Excel export
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### ✈️ CoreFares – B2B Travel Booking Platform
-`Module Federation` `Rsbuild` `TanStack Query` `Docker` `AWS EKS`
-- 4 independently deployable React apps (flight booking, admin console, hotel search) composed with shared singleton dependencies
-- Suite-wide session engine: silent JWT refresh, cross-tab idle sync via BroadcastChannel, Axios 401 retry
-- Async-polling flight search with 20+ filters, PNR queues with infinite scroll, Excel/CSV exports
+### 🎫 CoreDesk
+**Enterprise Email Helpdesk Platform**
 
-> CoreDesk and CoreFares are company projects, so source code is private.
+<img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" />
+
+- ✉️ Reply/compose workspace: rich-text editor, canned responses, attachment validation, auto-saved drafts
+- 🛡️ RBAC with permission codes: reusable guard component + cached, fail-closed permission hook
+- 📊 Live dashboard (15s refresh), agent break state machine, TAT report with Excel export
+
+</td>
+<td width="50%" valign="top">
+
+### ✈️ CoreFares
+**B2B Travel Booking Platform**
+
+<img src="https://img.shields.io/badge/Module_Federation-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/Rsbuild-FFA500?style=flat-square" />
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS_EKS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+
+- 🧱 4 independently deployable React apps (flights, admin, hotels) with shared singleton deps
+- 🔄 Session engine: silent JWT refresh, cross-tab idle sync (BroadcastChannel), Axios 401 retry
+- ⚡ Async-polling flight search, 20+ filters, PNR queues with infinite scroll, Excel/CSV export
+
+</td>
+</tr>
+</table>
+
+> 🔒 *CoreDesk and CoreFares are company projects, so source code is private.*
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=prashant0612&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashant0612&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=prashant0612&theme=tokyonight&hide_border=true" />
-</p>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=prashant0612&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashant0612&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=prashant0612&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=prashant0612&theme=tokyonight&no-frame=true&row=1&column=6" />
+
+</div>
 
 ---
 
 ## 🎓 Education
 
-**B.Tech, Computer Science & Engineering** · Maulana Azad College of Engineering and Technology, Patna (2019 – 2023) · CGPA 8.17
+**B.Tech – Computer Science & Engineering** · Maulana Azad College of Engineering and Technology, Patna
+<sub>2019 – 2023 · CGPA 8.17</sub>
 
 ---
 
-<p align="center">💡 Always learning, always building. Let's connect and create something great together!</p>
+## 🤝 Let's Connect
+
+<div align="center">
+
+Open to **frontend roles** · **React / Next.js / Node.js** collaborations · **DSA** practice partners
+
+<a href="https://www.linkedin.com/in/prashant-verma0024/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:prashantverma0612@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/>
+
+*💡 Always learning, always building.*
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
